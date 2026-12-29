@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="C++ Coding Notebook — C++ arrays, vectors, heaps practice archive and student-teacher dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101a"/>
+      <stop offset="100%" stop-color="#172235"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="22%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="rgba(56,189,248,0.16)"/>
+      <stop offset="100%" stop-color="#0b101a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#94a3b8" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1200" height="420" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="420" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#dots)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1200" height="5" fill="url(#bar)"/>
+
+    <!-- Category pill -->
+    <rect x="64" y="64" width="140" height="28" rx="14" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="80" cy="78" r="4" fill="#38bdf8"/>
+    <text x="93" y="82.5" fill="#38bdf8" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">C++ &amp; DSA</text>
+
+    <!-- Title & subtitle -->
+    <text x="64" y="156" fill="#f8fafc" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-0.6">C++ Coding Notebook</text>
+    <text x="64" y="212" fill="#cbd5e1" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="18.5" font-weight="400">C++ arrays, vectors, heaps practice archive and student-</text><text x="64" y="240" fill="#cbd5e1" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="18.5" font-weight="400">teacher dashboard</text>
+
+    <!-- Tech pills -->
+    <rect x="64" y="296" width="72" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.2"/><text x="100.0" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">C++</text><rect x="146" y="296" width="140" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.2"/><text x="216.0" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">Arrays/Vectors</text><rect x="296" y="296" width="72" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.2"/><text x="332.0" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">Heaps</text>
+
+    <!-- Footer repo tag -->
+    <text x="64" y="384" fill="#64748b" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5">github.com/Dinesh123207/my-coding-notebook-cpp</text>
+
+    <!-- Right-side bespoke motif -->
+    
+    <g transform="translate(768,58)">
+      <rect x="0" y="0" width="380" height="304" rx="18" fill="#0d1422" fill-opacity="0.75" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+      <rect x="34" y="42" width="312" height="202" rx="10" fill="#090f1b" stroke="#334155" stroke-width="1.5"/>
+      <circle cx="52" cy="60" r="4.5" fill="#f43f5e"/><circle cx="68" cy="60" r="4.5" fill="#fbbf24"/><circle cx="84" cy="60" r="4.5" fill="#10b981"/>
+      <line x1="34" y1="76" x2="346" y2="76" stroke="#1e293b" stroke-width="1.2"/>
+      <text x="54" y="110" fill="#38bdf8" font-family="Consolas,monospace" font-size="14" font-weight="700">$ run workflow</text>
+      <rect x="54" y="128" width="196" height="9" rx="4" fill="#a78bfa" fill-opacity="0.55"/>
+      <rect x="74" y="148" width="232" height="9" rx="4" fill="#334155"/>
+      <rect x="74" y="168" width="164" height="9" rx="4" fill="#38bdf8" fill-opacity="0.45"/>
+      <rect x="54" y="188" width="132" height="9" rx="4" fill="#334155"/>
+      <text x="54" y="224" fill="#10b981" font-family="Consolas,monospace" font-size="12" font-weight="600">&gt; status: verified ✓</text>
+      <text x="190" y="276" text-anchor="middle" fill="#94a3b8" font-family="Consolas,monospace" font-size="11">CODE · AUTOMATION · TOOLS</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="20" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>
