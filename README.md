@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="my-coding-notebook-cpp — Project Banner" />
+</p>
+
 # My Coding Notebook (C++)
 
 ## Detailed Summary
